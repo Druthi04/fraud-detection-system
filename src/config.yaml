@@ -1,0 +1,27 @@
+kafka:
+  bootstrap_servers: "localhost:9092"
+  topic: "transactions"
+  output_topic: "fraud_predictions"
+  security_protocol: "PLAINTEXT"
+
+mlflow:
+  experiment_name: "fraud_detection"
+  registered_model_name: "fraud_detection_xgboost"
+  tracking_uri: "http://localhost:5500"
+
+model:
+  test_size: 0.2
+  seed: 42
+  params:
+    n_estimators: 300
+    learning_rate: 0.05
+    max_depth: 5
+    subsample: 0.8
+    colsample_bytree: 0.8
+    scale_pos_weight: 10
+    tree_method: "hist"
+  path: "src/models/fraud_detection_model.pkl"
+
+data:
+  train_path: "src/data/train_transaction.csv"
+  identity_path: "src/data/train_identity.csv"

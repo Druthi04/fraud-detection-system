@@ -1,0 +1,45 @@
+# Large data files
+src/data/
+src/data/train_transaction.csv
+src/data/train_identity.csv
+*.csv
+
+# Trained model files
+src/models/
+*.pkl
+*.ubj
+
+# MLflow tracking files
+mlruns/
+mlruns.db
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment files
+.env
+*.env
+
+# Logs
+src/logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Typo file
+.gotignore
+
+# Python version file
+.python-version
+pyproject.toml
